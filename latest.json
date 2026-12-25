@@ -1,13 +1,14 @@
 {
- "version": "1.2.0",
- "sha256": "8f49f435b001d33d0edbdd7f95d9f713d9b60596e9c91daf9c96ef97fd5b5ecc",
- "size": 101797904,
+ "version": "1.3.0",
+ "sha256": "78888563af5591dbc40f26db72e55d5e33e23dd904eebf4523d63b488a28ae8a",
+ "size": 101832091,
  "parts": [
   "Kaartenbak-Setup.exe"
  ],
  "notes": [
-  "Meerdere mensen op één adres, ieder met een eigen verjaardag.",
-  "Vul een postcode in en de straat, plaats en huisnummers verschijnen vanzelf.",
-  "Is een adres niet compleet? Dan staat er een berichtje klaar om het te vragen."
+  "Ruimte voor een tweede mobiel nummer en een tweede e-mailadres.",
+  "Lege gegevens en foto's worden aangevuld uit Google Contacten, alleen bij mensen die al in de Kaartenbak staan.",
+  "Bij elke keer afsluiten wordt een reservekopie gemaakt.",
+  "Versiering voor kerst, oud en nieuw en elk seizoen. Uitzetten kan bij Instellingen."
  ]
 }
