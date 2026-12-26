@@ -1,13 +1,14 @@
 {
- "version": "1.4.0",
- "sha256": "125be68f9264809b2de984d4864936cdf5ac7eff262911eda02893f5b34ab5fe",
- "size": 101874836,
+ "version": "1.4.1",
+ "sha256": "be4299495d5cae23cbc4a069a8f2eb115a93bcc564664ffbd74e136dfe111a44",
+ "size": 101866470,
  "parts": [
   "Kaartenbak-Setup.exe"
  ],
  "notes": [
   "Na het opslaan blijft de lijst staan waar hij stond, bij dezelfde persoon.",
   "De Kaartenbak opent nu over het hele scherm.",
-  "Bij Instellingen kun je ook de lettergrootte Klein en Kleiner kiezen."
+  "Bij Instellingen kun je ook de lettergrootte Klein en Kleiner kiezen.",
+  "Een update wacht voortaan als er geen reservekopie van je adressen gemaakt kan worden."
  ]
 }
